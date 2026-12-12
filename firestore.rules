@@ -1,0 +1,15 @@
+rules_version = '2';
+// Jede/r der 9 darf genau einmal abstimmen (nur create, kein update/delete).
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /votes/{voter} {
+      allow read: if true;
+      allow create: if voter in ['thomas-s','thomas-k','ulf','marco','lars','henning','mattek','karsten','marcus']
+        && request.resource.data.keys().hasOnly(['voter', 'boat', 'ts'])
+        && request.resource.data.voter == voter
+        && request.resource.data.boat in ['rhodos-1','rhodos-2','rhodos-3','rhodos-4','rhodos-5','rhodos-6','rhodos-7','volos-1','volos-2','volos-3','volos-4','volos-5','volos-6','ionisch-1','ionisch-2','ionisch-3','ionisch-4','ionisch-5','ionisch-6','ionisch-7','ionisch-8','ionisch-9','ionisch-10']
+        && request.resource.data.ts == request.time;
+      allow update, delete: if false;
+    }
+  }
+}

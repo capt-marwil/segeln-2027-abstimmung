@@ -1,0 +1,9 @@
+# Plan
+
+- [x] Bootsangebote aus der Mail extrahieren (23 Boote, 3 Reviere)
+- [x] Seite bauen: Leaderboard, Karten je Revier, Abstimmungsformular
+- [x] Firestore-Regeln: nur 9 Namen, je eine Stimme
+- [x] Repo + GitHub Pages
+- [ ] Firebase-Projekt anlegen (Marcus), Config in `js/config.js` eintragen
+- [ ] Firestore-Regeln in der Konsole einspielen
+- [ ] Link in die WhatsApp-Gruppe
