@@ -18,10 +18,10 @@ export const REGIONS = [
   { id: "ionisch", name: "Ionisches Meer", sub: "Lefkas · Meganisi, Kefalonia, Ithaka" },
 ];
 
-// Aus der Firebase-Konsole (Projekteinstellungen → Web-App). Leer = Demo-Modus (nur lokal).
+// Firebase-Web-Config (öffentlich, kein Geheimnis – Schutz über firestore.rules). Leer = Demo-Modus.
 export const FIREBASE = {
-  apiKey: "",
-  authDomain: "",
-  projectId: "",
-  appId: "",
+  apiKey: "AIzaSyCH5NrWfW-7eL63f_Nd6zptGssloTtr68c",
+  authDomain: "segeln-2027.firebaseapp.com",
+  projectId: "segeln-2027",
+  appId: "1:569775670188:web:8da7e0e007e2bc768f3009",
 };

@@ -4,6 +4,6 @@
 - [x] Seite bauen: Leaderboard, Karten je Revier, Abstimmungsformular
 - [x] Firestore-Regeln: nur 9 Namen, je eine Stimme
 - [x] Repo + GitHub Pages
-- [ ] Firebase-Projekt anlegen (Marcus), Config in `js/config.js` eintragen
-- [ ] Firestore-Regeln in der Konsole einspielen
+- [x] Firebase-Projekt `segeln-2027` angelegt (Firestore europe-west3), Config eingetragen
+- [x] Firestore-Regeln eingespielt und getestet
 - [ ] Link in die WhatsApp-Gruppe
